@@ -1,0 +1,17 @@
+{
+  "name": "Imane Najib — Portfolio",
+  "short_name": "Imane Najib",
+  "description": "Portfolio of Imane Najib — Software Engineering Student & Full Stack Developer.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050816",
+  "theme_color": "#050816",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
