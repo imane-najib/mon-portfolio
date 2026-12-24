@@ -208,7 +208,7 @@ Le site est un site statique (une seule page, navigation par ancres) : aucun rew
 
 **À noter :**
 
-- Les liens `/cv/Imane_Najib_CV.pdf` et `/og-image.png` sont **absolus à la racine du domaine**. Pour un déploiement dans un sous-chemin (ex. `https://user.github.io/portfolio/`), définissez `base` dans `vite.config.ts` et préfixez `cvUrl` dans `src/data/portfolio.ts` ainsi que les balises `og:image` / `twitter:image` dans `index.html`.
+- Le lien du CV est déjà préfixé automatiquement par la base Vite (`import.meta.env.BASE_URL`), il fonctionne donc aussi sous un sous-chemin. Pour `og:image` / `twitter:image` et les autres fichiers publics référencés en dur dans `index.html`, adaptez les chemins ou l'URL canonique si nécessaire.
 - Ajoutez éventuellement un `sitemap.xml` et l'URL de votre domaine dans `public/robots.txt`.
 - Pensez à mettre à jour l'URL canonique / `og:url` si vous ajoutez ces balises.
 

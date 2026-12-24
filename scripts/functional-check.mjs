@@ -15,7 +15,7 @@ const PROFILE = {
   phoneHref: 'tel:+212615897656',
   linkedin: 'https://www.linkedin.com/in/imane-najib-bb15b22a0/',
   github: 'https://github.com/imane-najib',
-  cv: '/cv/Imane_Najib_CV.pdf',
+  cv: '/mon-portfolio/cv/Imane_Najib_CV.pdf',
 };
 
 const results = [];
