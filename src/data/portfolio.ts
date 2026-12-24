@@ -110,7 +110,7 @@ export const profile = {
   githubDisplay: 'github.com/imane-najib',
   location: 'Morocco',
   // Préfixé par la base Vite pour que le lien reste valide même sous un sous-chemin (ex. GitHub Pages).
-  cvUrl: `${import.meta.env.BASE_URL}cv/Imane_Najib_CV.pdf`,
+  cvUrl: `${import.meta.env.BASE_URL}mon-portfolio/cv/Imane_Najib_CV.pdf`,
   cvFileName: 'Imane_Najib_CV.pdf',
 } as const;
 
